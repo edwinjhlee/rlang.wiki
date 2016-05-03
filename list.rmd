@@ -1,0 +1,30 @@
+---
+title: "list"
+output: html_document
+---
+
+# Diff from vector
+
+Elements inside could be of different types.
+
+```{r}
+l <- list("a", 1, 2, 3)
+l_with_name <- list(a=1, b=2, c=3)
+l3 <- list(c(1,2,3), c(4,5,6))
+```
+
+# Name dimensions
+
+```{r}
+m <- matrix(1:6, c(2,3))
+dimnames(m) <- list(letters[1:2], letters[1:3])
+```
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,78 @@
+---
+title: "BookNotes"
+output: html_document
+---
+
+#About Matrix
+
+#Matrix Creation
+
+The following are equivalent
+
+```{r}
+matrix(1:8, c(4, 2))
+matrix(1:8, nrow=2, ncol=4)
+```
+
+row-first creation
+
+```{r}
+matrix(1:8, nrow=2, byrow=T)
+t(matrix(1:8, nrow=4))
+```
+
+Obviously, the first way is more readable.
+
+#Diff from Vector
+
+Only one more attributes called `dim`
+
+```{r}
+v = 1:9
+class(v)
+dim(v) <- c(3, 3)
+v
+class(v)
+```
+
+
+#Deal with Dimension Shrink Problem P67
+
+```{r}
+z = matrix(1:8, c(4,2))
+z[2,]
+z[2,,drop=F]
+class(z[2,]) #or attributes(z[2,])
+class(z[2,,drop=F]) #or attributes(z[2,,drop=F])
+```
+
+#`apply`
+
+```{r}
+z = matrix(1:8, c(4,2))
+z
+apply(z, 1, function(x) x/c(2,8))
+apply(z, 1, function(x) x/c(2,8,2,8))
+apply(z, 2, function(x) x/c(2,8))
+apply(z, 2, function(x) x/c(2,8,2,8))
+```
+```
+
+#`rbind` and `cbind`
+
+```{r}
+z = matrix(1:6, c(3,2))
+z1 = matrix(1:6, c(3, 2))
+rbind(z, z1)
+cbind(z, z1)
+```
+
+#Cookbooks
+
+```{r}
+lrows=3
+lcols=2
+matrix(runif(lrows * lcols), nrow=lrows)
+```
+
+

@@ -1,0 +1,23 @@
+
+
+#basic reference
+
+[r-tutor](http://www.r-tutor.com/r-introduction/vector/combining-vectors)
+[quick-r](http://statmethods.net/graphs/bar.html)
+
+
+#Setting Environment
+
+[]
+
+```{r}
+Sys.setlocale(, "chs")
+```
+
+
+
+
+
+
+
+

@@ -1,0 +1,16 @@
+---
+title: "array.md"
+output: html_document
+---
+
+#Array Creation
+
+Array is a n-dimension vector, while matrix is 2-dimension vector. Diff is an attribute called `dim`.
+
+```{r}
+v <- 1:24
+class(v)
+dim(v) <- c(2,3,4)
+class(v)
+all(v == array(1:24, c(2,3,4)))
+```
